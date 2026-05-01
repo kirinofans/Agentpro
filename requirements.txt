@@ -1,0 +1,21 @@
+# Core dependencies
+anthropic>=0.18.0       # MiMo API 调用
+kilocode>=0.1.0         # KiloCode 框架
+opencode>=1.0.0         # OpenCode 框架
+
+# Async support
+aiofiles>=23.0.0
+asyncio-throttle>=1.0.0
+
+# Code analysis
+astroid>=3.0.0          # AST 分析
+tree-sitter>=0.21.0     # 代码解析
+
+# Testing
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
+pytest-cov>=4.1.0
+
+# Utilities
+tqdm>=4.66.0
+rich>=13.7.0            # 格式化输出
